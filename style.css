@@ -82,6 +82,19 @@ nav {
 }
 
 /* =====================
+   Hero Emblem
+   ===================== */
+.hero-emblem {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid rgba(201, 168, 76, 0.5);
+  margin-bottom: 24px;
+  animation: fadeUp 1s ease both;
+}
+
+/* =====================
    Hero Section
    ===================== */
 .hero {
